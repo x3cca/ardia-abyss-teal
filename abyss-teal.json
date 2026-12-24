@@ -3,7 +3,10 @@
     "accent": "#E2352B",
     "tabSelected": "#1F4751",
     "tabSelectedText": "#F1F6F7",
-    "tabSelectedBorder": ["#E2352BCC", "#E2352B66"],
+    "tabSelectedBorder": [
+      "#E2352BCC",
+      "#E2352B66"
+    ],
     "tabHover": "#1A3B44",
     "tabPressed": "#173640",
     "pinnedSelectedFill": "#1F4751",
@@ -28,8 +31,44 @@
     "popoverBorder": "#2B4C55",
     "tooltipFill": "#0D242B",
     "tooltipText": "#E6EEF0",
-    "formAccent": "#2F8492",
-    "formAccentPressed": "#276E7A",
+    "formAccent": "#2B7A87",
+    "formAccentPressed": "#236671",
+    "onAccent": "#FFFFFF"
+  },
+  "light": {
+    "accent": "#C8261D",
+    "tabSelected": "#FFFFFF",
+    "tabSelectedText": "#0E2A32",
+    "tabSelectedBorder": [
+      "#C8261DCC",
+      "#C8261D66"
+    ],
+    "tabHover": "#C9DADE",
+    "tabPressed": "#BBCFD4",
+    "pinnedSelectedFill": "#FFFFFF",
+    "pinnedSelectedRim": "#C8261D",
+    "pinnedSelectedOutline": "#C8261D99",
+    "textPrimary": "#122E36",
+    "textTab": "#23444D",
+    "textSecondary": "#3F5E67",
+    "textTertiary": "#506C74",
+    "icon": "#2F525B",
+    "placeholder": "#506C74",
+    "urlPill": "#F4F8F9",
+    "panel": "#F4F8F9",
+    "panelBorder": "#B5C9CE",
+    "ntpBarSolid": "#F4F8F9",
+    "ntpBarBorder": "#B5C9CE",
+    "commandBarSelected": "#D3E2E5",
+    "commandBarHover": "#E3EDEF",
+    "rowSelected": "#D3E2E5",
+    "rowHover": "#E3EDEF",
+    "popoverFill": "#F4F8F9",
+    "popoverBorder": "#B5C9CE",
+    "tooltipFill": "#122E36",
+    "tooltipText": "#F1F6F7",
+    "formAccent": "#1F6B78",
+    "formAccentPressed": "#185662",
     "onAccent": "#FFFFFF"
   }
 }
