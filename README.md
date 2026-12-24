@@ -4,6 +4,8 @@ A dark theme for the [Ardia browser](https://ardia.dev), based on the speckled "
 
 Made on Ardia 0.2.53 on Linux. Dark mode only.
 
+![New tab page and sidebar in Abyss Teal](screenshot.png)
+
 ## Install (Linux and macOS)
 
 1. Copy the theme into Ardia's themes folder:
