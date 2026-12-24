@@ -34,3 +34,7 @@ ardia call profiles.setLook --params '{"profile":"default","color":"blue","theme
 Optional: set the selected tab's glow to Soft in **Settings › Appearance**.
 
 Unofficial. Not affiliated with Ardia or Lenovo.
+
+## License
+
+[MIT](LICENSE)
